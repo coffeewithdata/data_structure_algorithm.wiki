@@ -43,19 +43,22 @@ Sample program 1 : https://gist.github.com/codelance/4186240
 
 Sample program 2 : https://github.com/pedrovgs/Algorithms/blob/master/src/main/java/com/github/pedrovgs/problem75/SelectionSort.java 
 
-What you need to know?
+**What you need to know?**
 
 > Inefficient for large data sets.
 
 > Very simple to implement.
 
-Time Complexity
+**Time Complexity**
 
 > Best Case Sort: O(n^2)
 
+
 > Average Case Sort: O(n^2)
 
+
 > Worst Case Sort: O(n^2)
+
 
 Space Complexity
 
