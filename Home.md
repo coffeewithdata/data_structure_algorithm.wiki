@@ -22,7 +22,8 @@ List of Data Structures
 ## List of Algorithms :
 ### 1. Sorting Algorithms 
   [Quick animation  on sorting algorithms .  Very good idea on each sorting algorithms  ](https://www.toptal.com/developers/sorting-algorithms)
-[program for each algorithms ](https://algs4.cs.princeton.edu/cheatsheet/)
+
+[Java program for each algorithms ](https://algs4.cs.princeton.edu/cheatsheet/)
 
 
 ### 1. Search Algorithm 
