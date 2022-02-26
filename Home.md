@@ -2,9 +2,12 @@ Welcome to the data structure algorithm wiki!
 
 Reference Link :
 
-https://github.com/TSiege/Tech-Interview-Cheat-Sheet.   It provided good overview on top improvement  DS and algorithm 
+ It provided good overview on top improvement  DS and algorithm 
+ https://github.com/TSiege/Tech-Interview-Cheat-Sheet.  
 
-https://github.com/thepranaygupta/Data-Structures-and-Algorithms 
+It provided all the algorithm and interview Questions  : https://github.com/pedrovgs/Algorithms 
+
+Its complete reference for DSA (all program language code,desc, video link,etc)   https://github.com/thepranaygupta/Data-Structures-and-Algorithms 
 
 
 
