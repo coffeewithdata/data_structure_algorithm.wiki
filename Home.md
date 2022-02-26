@@ -1,5 +1,10 @@
 Welcome to the data structure algorithm wiki!
 
+Reference Link :
+
+https://github.com/TSiege/Tech-Interview-Cheat-Sheet.   It provided good overview on top improvement  DS and algorithm 
+
+https://github.com/thepranaygupta/Data-Structures-and-Algorithms 
 
 
 
@@ -14,7 +19,11 @@ List of Data Structures
 7. Graph
 
 
+## List of Algorithms :
+### 1. Sorting Algorithms 
+  [Quick animation  on sorting algorithms .  Very good idea on each sorting algorithms  ](https://www.toptal.com/developers/sorting-algorithms)
+[program for each algorithms ](https://algs4.cs.princeton.edu/cheatsheet/)
 
-https://github.com/TSiege/Tech-Interview-Cheat-Sheet.   It provided good overview on top improvement  DS and algorithm 
 
-https://github.com/thepranaygupta/Data-Structures-and-Algorithms 
+### 1. Search Algorithm 
+> *  
