@@ -38,7 +38,7 @@ Description : https://github.com/TSiege/Tech-Interview-Cheat-Sheet#selection-sor
 
 Sample program 1 : https://gist.github.com/codelance/4186240 
 
-Sample program 2
+Sample program 2 : https://github.com/pedrovgs/Algorithms/blob/master/src/main/java/com/github/pedrovgs/problem75/SelectionSort.java 
 
 What you need to know?
 
