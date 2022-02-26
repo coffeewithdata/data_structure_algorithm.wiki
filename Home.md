@@ -19,12 +19,43 @@ List of Data Structures
 7. Graph
 
 
-## List of Algorithms :
-### 1. Sorting Algorithms 
-  [Quick animation  on sorting algorithms .  Very good idea on each sorting algorithms  ](https://www.toptal.com/developers/sorting-algorithms)
+# List of Algorithms :
 
-[Java program for each algorithms ](https://algs4.cs.princeton.edu/cheatsheet/)
+## 1. Sorting Algorithms 
+  [Quick animation  on sorting algorithms .  Very good idea on each sorting algorithms ](https://www.toptal.com/developers/sorting-algorithms)
+
+  [Java program for each algorithms ](https://algs4.cs.princeton.edu/cheatsheet/)
+
+* Selection sort 
+* Insertion sort
+* Merge Sort
+* Quick sort
 
 
-### 1. Search Algorithm 
+### Selection Sort 
+
+Description : https://github.com/TSiege/Tech-Interview-Cheat-Sheet#selection-sort  
+
+Sample program : 
+
+What you need to know?
+
+> Inefficient for large data sets.
+
+> Very simple to implement.
+
+Time Complexity
+
+> Best Case Sort: O(n^2)
+
+> Average Case Sort: O(n^2)
+
+> Worst Case Sort: O(n^2)
+
+Space Complexity
+
+> Worst Case: O(1)
+
+
+### 2. Search Algorithm 
 > *  
