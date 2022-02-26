@@ -33,6 +33,7 @@ List of Data Structures
 * Insertion sort
 * Merge Sort
 * Quick sort
+* Bubble sort
 
 
 ### Selection Sort 
@@ -95,6 +96,50 @@ Visualization
 ![insertion sort demo](https://camo.githubusercontent.com/ac772dfad98df54c1658e98dcfeb11f76aa7e7f027558554067c9eeef219d852/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30662f496e73657274696f6e2d736f72742d6578616d706c652d33303070782e676966)
 
 (source: Wikipedia, Insertion Sort)
+
+
+[Sample Code](https://github.com/pedrovgs/Algorithms/blob/master/src/main/java/com/github/pedrovgs/problem76/InsertionSort.java) : 
+
+
+
+
+
+### Merge sort 
+
+
+**Definition**
+
+A divide and conquer algorithm.
+
+Recursively divides entire array by half into subsets until the subset is one, the base case.
+Once the base case is reached results are returned and sorted ascending left to right.
+Recursive calls are returned and the sorts double in size until the entire array is sorted.
+
+**What you need to know**
+
+This is one of the fundamental sorting algorithms.
+
+It is used in many big data tools including spark
+
+Know that it divides all the data into as small possible sets then compares them.
+
+**Time Complexity**
+
+Worst Case: O(n log n)
+
+Average Case: O(n log n)
+
+Best Case: O(n)
+
+**Space Complexity**
+
+Worst Case: O(1)
+
+
+**Visualization**
+
+
+
 
 
 
