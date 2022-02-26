@@ -61,7 +61,37 @@ Space Complexity
 
 > Worst Case: O(1)
 
+###  Insertion sort 
 
+Definition
+
+A comparison based sorting algorithm.
+
+Iterates left to right comparing the current cursor to the previous item.
+If the cursor is smaller than the item on the left it swaps positions and the cursor compares itself again to the left hand side until it is put in its sorted position.
+As the algorithm processes the data set, the left side becomes increasingly sorted until it is fully sorted.
+Changes the array in place.
+
+
+What you need to know
+1. Inefficient for large data sets, but can be faster for than other algorithms for small ones.
+2. Although it has an O(n^2) time complexity, in practice it is slightly less since its comparison scheme only requires checking place if it is smaller than its neighbor.
+
+> Time Complexity
+> Best Case: O(n)
+> Average Case: O(n^2)
+> Worst Case: O(n^2)
+
+
+Space Complexity
+
+Worst Case: O(n)
+
+Visualization
+
+https://camo.githubusercontent.com/ac772dfad98df54c1658e98dcfeb11f76aa7e7f027558554067c9eeef219d852/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f302f30662f496e73657274696f6e2d736f72742d6578616d706c652d33303070782e676966
+
+(source: Wikipedia, Insertion Sort)
 
 
 
