@@ -36,7 +36,9 @@ List of Data Structures
 
 Description : https://github.com/TSiege/Tech-Interview-Cheat-Sheet#selection-sort  
 
-Sample program : 
+Sample program 1 : https://gist.github.com/codelance/4186240 
+
+Sample program 2
 
 What you need to know?
 
@@ -55,6 +57,9 @@ Time Complexity
 Space Complexity
 
 > Worst Case: O(1)
+
+
+
 
 
 ### 2. Search Algorithm 
