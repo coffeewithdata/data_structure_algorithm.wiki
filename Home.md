@@ -144,5 +144,27 @@ Worst Case: O(1)
 
 Sample code :  https://github.com/joeyajames/Java/blob/master/mergeSort.java 
 
-### 2. Search Algorithm 
+
+###  Quick Sort 
+
+
+**Definition**
+
+A divide and conquer algorithm
+* Partitions entire data set in half by selecting a random pivot element and putting all smaller elements to the left of the element and larger ones to the right.
+* It repeats this process on the left side until it is comparing only two elements at which point the left side is sorted.
+* When the left side is finished sorting it performs the same operation on the right side.
+* Computer architecture favors the quicksort process.
+* Changes the array in place.
+What you need to know
+While it has the same Big O as (or worse in some cases) many other sorting algorithms it is often faster in practice than many other sorting algorithms, such as merge sort.
+Time Complexity
+Worst Case: O(n^2)
+Average Case: O(n log n)
+Best Case: O(n log n)
+Space Complexity
+Worst Case: O(log n)
+Visualization
+#
+## 2. Search Algorithm 
 > *  
